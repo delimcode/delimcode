@@ -1,16 +1,25 @@
-## Hi there 👋
+# Oi, eu sou o Gustavo 👋
 
-<!--
-**delimcode/delimcode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Análise e Desenvolvimento de Sistemas, com foco em backend com Python.
 
-Here are some ideas to get you started:
+## O que eu uso
+- Python
+- FastAPI (projetos simples)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Estudando agora
+- SQL e banco de dados
+- Git e GitHub
+- Nuvem com AWS
+- FastAPI
+
+## Objetivo
+- Conseguir minha primeira oportunidade como desenvolvedor.
+
+## Além do código
+- Gosto de Videogames, Rock, Musculação e planejo, no futuro, unir tecnologia e Educação Física.
+
+## Projeto atual
+Sistema de agendamento para salão de beleza, em desenvolvimento.
+
+## Contato
+- E-mail: delimagustavo2006@gmail.com
